@@ -16,8 +16,9 @@ PHP mit Symfony (Datenbank MySQL über ORM), HTML, JavaScript, CSS, Bootstrap
 
 Zuständigkeiten
 =
-LordSill => Backend/Frontend
-Mostey => Backend (Management)
+LordSill => Backend/Frontend 
+Mostey => Symfony, Management 
+Shawak => Backend/Frontend, Slim
 Devsome => 
 
 
